@@ -1,0 +1,117 @@
+#parent{
+    position: absolute;
+    background: linear-gradient(to right,rgb(1, 1, 110), rgb(3, 3, 230));
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-size: cover;
+}
+#sub{
+    position: absolute;
+    background-color: white;
+    margin-top: 10%;
+    margin-left: 35%;
+    width: 26%;
+    height: 70%;
+    border-radius: 6px;
+}
+.one{
+    position: absolute;
+    margin-top: 4%;
+    margin-left: 35%;
+    width: 24%;
+}
+.two{
+    position: absolute;
+    margin-top: 20%;
+    margin-left: 6%;
+    color: grey;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10px;
+}
+.three{
+    position: absolute;
+    margin-top: 26%;
+    margin-left: 6%;
+    padding: 7px;
+    width: 77%;
+    outline: none;
+}
+.four{
+    position: absolute;
+    margin-top: 40%;
+    margin-left: 6%;
+    color: grey;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10px;
+}
+.five{
+    position: absolute;
+    margin-top: 45%;
+    margin-left: 6%;
+    padding: 7px;
+    width: 77%;
+    outline: none;
+}
+.six{
+  position: absolute;
+    margin-top: 40%;
+    margin-left: 77%;
+    color: grey;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10px; 
+    color: blue;
+    text-decoration: none;
+}
+.seven{
+    position: absolute;
+    margin-top: 60%;
+    margin-left: 6%;
+}
+.eight{
+    position: absolute;
+    margin-top: 60%;
+    margin-left: 15%;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+}
+#down{
+    position: absolute;
+    background-color: rgb(243, 237, 237);
+    margin-top: 106%;
+    margin-left: 0;
+    height: 18%;
+    width: 100%;
+    top: 0;
+    left: 0;
+    border-radius: 0px 0px 6px 6px;
+}
+.nine{
+    position: absolute;
+    margin-left: 6%;
+    margin-top: 72%;
+    width: 82%;
+    padding: 8px;
+    background-color: rgb(3, 3, 230);
+    color: white;
+    outline: none;
+    border-style: none;
+}
+.ten{
+    position: absolute;
+    margin-top: 7%;
+    margin-left: 12%;
+    font-size: 13px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.oneone{
+    position: absolute;
+    margin-top: 7%;
+    margin-left: 47%;
+    font-size: 13px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    color: blue;
+}
